@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b45">
+<meta name="description" content="Ayyappan Digital Services - Online applications, resume creation, typing, printing, design and digital services in Vilangattur, Pudukkottai.">
+<title>Ayyappan Digital Services | Coming Soon</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+:root{--navy:#071b45;--blue:#1265df;--yellow:#ffc928;--light:#f3f7ff;--white:#fff;--text:#263653;--muted:#71809a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',Arial,sans-serif;background:var(--light);color:var(--navy);overflow-x:hidden}
+a{text-decoration:none}
+.container{width:90%;max-width:1200px;margin:auto}
+.topbar{background:var(--navy);color:white;padding:10px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px}
+.navbar{background:white;padding:15px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px;position:sticky;top:0;z-index:100;box-shadow:0 3px 15px #071b4510}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:52px;height:52px;border-radius:15px;background:var(--navy);display:flex;align-items:center;justify-content:center;color:var(--yellow);font-size:29px;font-weight:800;border:3px solid var(--yellow)}
+.brand-name{font-size:19px;font-weight:800;line-height:1.3}
+.brand-name span{color:var(--blue)}
+.brand-name small{display:block;font-size:9px;color:var(--muted);letter-spacing:1px}
+.navlinks{display:flex;align-items:center;gap:23px}
+.navlinks a{color:var(--navy);font-size:13px;font-weight:600}
+.navlinks a:hover{color:var(--blue)}
+.nav-contact{background:var(--yellow);color:var(--navy)!important;padding:11px 18px;border-radius:25px}
+.hero{background:linear-gradient(120deg,#061638,#0754c8);color:white;padding:75px 5%;position:relative;overflow:hidden}
+.hero-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+.coming{display:inline-block;background:#ffffff18;border:1px solid #ffffff50;color:var(--yellow);padding:8px 17px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:1px;margin-bottom:22px}
+.hero h1{font-size:clamp(38px,5vw,65px);line-height:1.15;font-weight:800}
+.hero h1 span{color:var(--yellow)}
+.hero h2{font-size:21px;margin:18px 0 12px}
+.hero p{color:#d4e1fa;line-height:1.8;font-size:14px;max-width:520px}
+.hero-buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:13px 23px;border-radius:30px;font-size:13px;font-weight:700;transition:.3s}
+.btn:hover{transform:translateY(-4px)}
+.btn-yellow{background:var(--yellow);color:var(--navy)}
+.btn-outline{border:1px solid white;color:white}
+.hero-art{background:linear-gradient(145deg,#fff,#d9e8ff);min-height:320px;border-radius:30px;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:30px;position:relative;box-shadow:0 20px 50px #0003}
+.computer{width:85%;max-width:340px;text-align:center}
+.screen{background:linear-gradient(135deg,#071b45,#1670ed);height:180px;border:9px solid #243b61;border-radius:15px;display:flex;justify-content:center;align-items:center;flex-direction:column;color:white;box-shadow:0 10px 20px #071b4530}
+.screen strong{font-size:24px;color:var(--yellow)}
+.screen span{font-size:12px;margin-top:8px}
+.monitor-stand{width:55px;height:20px;background:#52698a;margin:auto}
+.monitor-base{width:110px;height:8px;background:#263d60;border-radius:10px;margin:auto}
+.hero-art h3{color:var(--navy);margin-top:23px;font-size:18px}
+.section{padding:75px 0}
+.section-heading{text-align:center;margin-bottom:40px}
+.section-heading .tag{color:var(--blue);font-size:12px;font-weight:700;letter-spacing:2px}
+.section-heading h2{font-size:34px;margin:9px 0}
+.section-heading h2 span{color:var(--blue)}
+.section-heading p{color:var(--muted);font-size:13px;line-height:1.8}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.service-card{background:white;border:1px solid #e3eafa;border-radius:20px;padding:27px 20px;box-shadow:0 7px 22px #071b4508;transition:.3s;cursor:pointer}
+.service-card:hover{transform:translateY(-7px);border-color:var(--blue);box-shadow:0 15px 30px #1265df18}
+.service-card:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.service-icon{width:58px;height:58px;border-radius:16px;background:#eaf2ff;display:flex;align-items:center;justify-content:center;font-size:29px;margin-bottom:18px}
+.service-card h3{font-size:16px;margin-bottom:10px}
+.service-card p{color:var(--muted);font-size:12px;line-height:1.8}
+.price{display:block;color:var(--blue);font-size:12px;font-weight:700;margin-top:15px}
+.about-section{background:white}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about-visual{background:linear-gradient(135deg,#071b45,#1265df);color:white;border-radius:25px;min-height:300px;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:30px;text-align:center}
+.about-visual .big-icon{font-size:75px}
+.about-visual h3{color:var(--yellow);font-size:24px;margin-top:15px}
+.about-content h2{font-size:32px;margin-bottom:18px}
+.about-content h2 span{color:var(--blue)}
+.about-content p{color:var(--muted);font-size:13px;line-height:2}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:23px}
+.feature{font-size:12px;font-weight:600;color:var(--navy)}
+.feature span{color:#0aab72;margin-right:7px}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why-card{background:white;text-align:center;padding:27px 15px;border-radius:18px;border-bottom:4px solid var(--yellow)}
+.why-card .icon{font-size:35px}
+.why-card h3{font-size:15px;margin:13px 0 8px}
+.why-card p{color:var(--muted);font-size:12px;line-height:1.7}
+.launch{background:linear-gradient(120deg,#061638,#0754c8);color:white;text-align:center;padding:55px 20px}
+.launch h2{font-size:34px;color:var(--yellow)}
+.launch p{font-size:13px;color:#d5e4ff;margin:13px 0 24px}
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.contact-card{background:white;border:1px solid #e4eafa;border-radius:17px;padding:23px;display:flex;gap:16px;align-items:center}
+.contact-card .contact-icon{width:50px;height:50px;background:#eaf2ff;display:flex;align-items:center;justify-content:center;border-radius:15px;font-size:24px;flex-shrink:0}
+.contact-card h3{font-size:14px}
+.contact-card p{font-size:12px;color:var(--muted);margin-top:5px;word-break:break-word}
+.socials{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-top:30px}
+.socials a{padding:11px 20px;border-radius:25px;background:white;border:1px solid #e0e9fa;color:var(--navy);font-size:13px;font-weight:600;transition:.3s}
+.socials a:hover{background:var(--blue);color:white}
+footer{background:#06152f;color:white;padding:48px 5% 20px}
+.footer-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}
+footer h3{color:var(--yellow);margin-bottom:17px;font-size:17px}
+footer p,footer a{color:#c5d3ed;font-size:12px;line-height:2.1;display:block}
+footer a:hover{color:var(--yellow)}
+.copyright{text-align:center;border-top:1px solid #ffffff20;margin-top:35px;padding-top:20px;color:#9eafd0;font-size:11px}
+.whatsapp-float{position:fixed;bottom:22px;right:20px;z-index:200;background:#19c46b;color:white;border-radius:50px;padding:13px 19px;box-shadow:0 5px 20px #0003;font-size:13px;font-weight:700}
+@media(max-width:900px){.service-grid{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}.navlinks{gap:13px}}
+@media(max-width:650px){.topbar{justify-content:center;text-align:center}.navbar{justify-content:center;position:relative;flex-wrap:wrap}.navlinks{justify-content:center;width:100%;flex-wrap:wrap;gap:12px 18px}.navlinks a{font-size:12px}.nav-contact{padding:8px 13px}.hero{padding:50px 6%}.hero-inner{grid-template-columns:1fr;text-align:center}.hero p{margin:auto}.hero-buttons{justify-content:center}.hero-art{min-height:270px}.section{padding:55px 0}.section-heading h2{font-size:27px}.service-grid{gap:12px}.service-card{padding:20px 13px}.service-card h3{font-size:14px}.service-card p{font-size:11px}.about-grid{grid-template-columns:1fr;gap:25px}.about-content h2{font-size:27px}.contact-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr;gap:25px}}
+@media(max-width:370px){.service-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="topbar">
+<span>📍 Vilangattur, Pudukkottai, Tamil Nadu</span><span>✉ ayyappanramalingam288@gmail.com</span><span>📞 +91 82209 89508</span>
+</div>
+<nav class="navbar">
+<a href="#home" class="brand"><div class="logo">A</div><div class="brand-name">Ayyappan <span>Digital Services</span><small>YOUR DIGITAL NEEDS, OUR PRIORITY</small></div></a>
+<div class="navlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a><a class="nav-contact" href="https://wa.me/918220989508" target="_blank" rel="noopener">Enquire Now</a></div>
+</nav>
+<section class="hero" id="home">
+<div class="hero-inner"><div><div class="coming">✦ COMING SOON ✦</div><h1>Ayyappan<br><span>Digital Services</span></h1><h2>Your Digital Needs, Our Priority.</h2><p>Your trusted destination for online applications, professional documentation, typing, printing, design and digital assistance.</p><div class="hero-buttons"><a href="#services" class="btn btn-yellow">Explore Services →</a><a href="https://wa.me/918220989508" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp Us</a></div></div>
+<div class="hero-art"><div class="computer"><div class="screen"><strong>ADS</strong><span>Ayyappan Digital Services</span><span>Browse • Learn • Grow</span></div><div class="monitor-stand"></div><div class="monitor-base"></div></div><h3>Smart Digital Solutions</h3></div></div>
+</section>
+<section class="section" id="services"><div class="container"><div class="section-heading"><span class="tag">WHAT WE OFFER</span><h2>Our <span>Services</span></h2><p>Explore our digital and computer service categories. Tap any service to enquire on WhatsApp.</p></div>
+<div class="service-grid">
+<div class="service-card" data-service="Online Services" tabindex="0" role="link" aria-label="Enquire about Online Services"><div class="service-icon">🌐</div><h3>Online Services</h3><p>Online Applications, Government Forms, PAN, Voter ID and certificate application assistance.</p><span class="price">Contact for Price</span></div>
+<div class="service-card" data-service="Resume & CV" tabindex="0" role="link" aria-label="Enquire about Resume and CV"><div class="service-icon">📄</div><h3>Resume & CV</h3><p>Professional Resume, CV, Cover Letter and Job Application preparation.</p><span class="price">Contact for Price</span></div>
+<div class="service-card" data-service="Typing Services" tabindex="0" role="link" aria-label="Enquire about Typing Services"><div class="service-icon">⌨️</div><h3>Typing Services</h3><p>English Typing, Tamil Typing, Document Typing and Data Entry.</p><span class="price">Contact for Price</span></div>
+<div class="service-card" data-service="Printing & Xerox" tabindex="0" role="link" aria-label="Enquire about Printing and Xerox"><div class="service-icon">🖨️</div><h3>Printing & Xerox</h3><p>Black & White Print, Colour Print, Xerox, Scanning and Lamination.</p><span class="price">Contact for Price</span></div>
+<div class="service-card" data-service="Graphic Design" tabindex="0" role="link" aria-label="Enquire about Graphic Design"><div class="service-icon">🎨</div><h3>Graphic Design</h3><p>Visiting Cards, Posters, Banners, Invitations, Logos and ID Card Design.</p><span class="price">Contact for Price</span></div>
+<div class="service-card" data-service="Travel Assistance" tabindex="0" role="link" aria-label="Enquire about Travel Assistance"><div class="service-icon">✈️</div><h3>Travel Assistance</h3><p>Flight Ticket, Bus Ticket, Hotel Booking and Travel Information Assistance.</p><span class="price">Contact for Price</span></div>
+<div class="service-card" data-service="Computer Services" tabindex="0" role="link" aria-label="Enquire about Computer Services"><div class="service-icon">💻</div><h3>Computer Services</h3><p>MS Office, Excel, Basic Computer Training and Internet Browsing.</p><span class="price">Contact for Price</span></div>
+<div class="service-card" data-service="Photo Services" tabindex="0" role="link" aria-label="Enquire about Photo Services"><div class="service-icon">📷</div><h3>Photo Services</h3><p>Passport Size Photo, Photo Editing, Background Removal and Resizing.</p><span class="price">Contact for Price</span></div>
+<div class="service-card" data-service="Email & PDF" tabindex="0" role="link" aria-label="Enquire about Email and PDF"><div class="service-icon">📧</div><h3>Email & PDF</h3><p>Email Assistance, PDF Editing, File Conversion and Document Formatting.</p><span class="price">Contact for Price</span></div>
+<div class="service-card" data-service="Bill Payment Assistance" tabindex="0" role="link" aria-label="Enquire about Bill Payment Assistance"><div class="service-icon">💳</div><h3>Bill Payment Assistance</h3><p>Online Utility Bill Payment and Digital Payment Assistance.</p><span class="price">Contact for Price</span></div>
+<div class="service-card" data-service="Online Shopping Help" tabindex="0" role="link" aria-label="Enquire about Online Shopping Help"><div class="service-icon">🛒</div><h3>Online Shopping Help</h3><p>Online Shopping Assistance, Order Support and Digital Services.</p><span class="price">Contact for Price</span></div>
+<div class="service-card" data-service="Educational Services" tabindex="0" role="link" aria-label="Enquire about Educational Services"><div class="service-icon">📚</div><h3>Educational Services</h3><p>Exam Applications, Online Registration and Educational Form Assistance.</p><span class="price">Contact for Price</span></div>
+</div></div></section>
+<section class="section about-section" id="about"><div class="container about-grid"><div class="about-visual"><div class="big-icon">💻</div><h3>Ayyappan Digital Services</h3><p>Your Digital Needs, Our Priority.</p></div><div class="about-content"><span class="tag">WHO WE ARE</span><h2>About <span>Us</span></h2><p>Ayyappan Digital Services is an upcoming digital service centre planned to help people with their everyday online and computer-related needs. Our goal is to make digital services simple, accessible and convenient.</p><div class="features"><div class="feature"><span>✔</span> Friendly Assistance</div><div class="feature"><span>✔</span> Reliable Support</div><div class="feature"><span>✔</span> Professional Work</div><div class="feature"><span>✔</span> Convenient Services</div></div></div></div></section>
+<section class="section"><div class="container"><div class="section-heading"><span class="tag">OUR COMMITMENT</span><h2>Why Choose <span>Us?</span></h2><p>We aim to make your digital experience simple and convenient.</p></div><div class="why-grid">
+<div class="why-card"><div class="icon">⚡</div><h3>Quick Assistance</h3><p>Easy and convenient support for your digital needs.</p></div>
+<div class="why-card"><div class="icon">🤝</div><h3>Friendly Support</h3><p>Helpful and respectful customer assistance.</p></div>
+<div class="why-card"><div class="icon">⭐</div><h3>Quality Work</h3><p>Careful attention to every service request.</p></div>
+<div class="why-card"><div class="icon">💰</div><h3>Affordable Pricing</h3><p>Contact us to know the service charges.</p></div>
+</div></div></section>
+<section class="launch"><div class="container"><div class="coming">✦ A NEW BEGINNING ✦</div><h2>We Are Coming Soon!</h2><p>Ayyappan Digital Services is getting ready to serve you. Stay connected for our launch updates.</p><a href="https://wa.me/918220989508?text=Hello%20Ayyappan%20Digital%20Services" target="_blank" rel="noopener" class="btn btn-yellow">Contact Us on WhatsApp</a></div></section>
+<section class="section" id="contact"><div class="container"><div class="section-heading"><span class="tag">GET IN TOUCH</span><h2>Contact <span>Us</span></h2><p>Have a question? Contact us for service information and pricing.</p></div><div class="contact-grid">
+<div class="contact-card"><div class="contact-icon">📞</div><div><h3>Phone / WhatsApp</h3><p>+91 82209 89508</p></div></div>
+<div class="contact-card"><div class="contact-icon">✉️</div><div><h3>Email Address</h3><p>ayyappanramalingam288@gmail.com</p></div></div>
+<div class="contact-card"><div class="contact-icon">📍</div><div><h3>Our Location</h3><p>Vilangattur, Karur Post, Avudaiyarkovil Taluk, Pudukkottai District, Tamil Nadu.</p></div></div>
+<div class="contact-card"><div class="contact-icon">🕒</div><div><h3>Business Hours</h3><p>Every Day: 8:00 AM – 8:00 PM (Planned Hours)</p></div></div>
+</div><div class="socials">
+<a href="https://youtube.com/@ayyappanramalingam288?si=ZeKGrOM8ES-hEc0w" target="_blank" rel="noopener">▶ YouTube</a>
+<a href="https://www.instagram.com/ayyappan_r03?lqvp=NGVtNmJyZnJpeXg5" target="_blank" rel="noopener">📸 Instagram</a>
+<a href="https://www.facebook.com/share/1CTbSpmBDr/" target="_blank" rel="noopener">f Facebook</a>
+<a href="https://www.google.com/maps/search/?api=1&query=Vilangattur%2C+Karur+Post%2C+Avudaiyarkovil%2C+Pudukkottai%2C+Tamil+Nadu" target="_blank" rel="noopener">📍 Find Location</a>
+</div></div></section>
+<footer><div class="footer-grid">
+<div><h3>Ayyappan Digital Services</h3><p>Your Digital Needs, Our Priority.</p><p>Upcoming Digital Service Centre at Vilangattur, Pudukkottai, Tamil Nadu.</p></div>
+<div><h3>Quick Links</h3><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#contact">Contact</a></div>
+<div><h3>Contact</h3><p>Phone: +91 82209 89508</p><p>Email: ayyappanramalingam288@gmail.com</p><p>Hours: 8:00 AM – 8:00 PM (Planned)</p></div>
+</div><div class="copyright">© 2026 Ayyappan Digital Services. All rights reserved.</div></footer>
+<a class="whatsapp-float" href="https://wa.me/918220989508?text=Hello%20Ayyappan%20Digital%20Services" target="_blank" rel="noopener">☘ WhatsApp</a>
+<script>
+(function(){
+  const cards = document.querySelectorAll('.service-card');
+  cards.forEach(function(card){
+    function enquire(){
+      const service = card.getAttribute('data-service');
+      const message = 'Hello Ayyappan Digital Services, I am interested in ' + service + '. Please share the details and price.';
+      const url = 'https://wa.me/918220989508?text=' + encodeURIComponent(message);
+      window.open(url, '_blank', 'noopener');
+    }
+    card.addEventListener('click', enquire);
+    card.addEventListener('keydown', function(event){
+      if(event.key === 'Enter' || event.key === ' '){
+        event.preventDefault();
+        enquire();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
